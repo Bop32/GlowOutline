@@ -173,10 +173,10 @@
               "Flags": 0,
               "autoFindGlowables": true,
               "defaultGlowColor": "0.1,0.32,0.79,1",
-              "DownSampleMethod": "Box",
-              "glowIntensity": 5,
-              "glowMips": 0,
-              "glowSize": 2,
+              "DownSampleMethod": "GaussianBlur",
+              "glowIntensity": 0.25,
+              "glowMips": 3,
+              "glowSize": 10,
               "objectsToGlow": [
                 {
                   "GameObject": {
@@ -341,7 +341,7 @@
               "OnComponentFixedUpdate": null,
               "OnComponentStart": null,
               "OnComponentUpdate": null,
-              "OutlinePreset": "Other"
+              "OutlinePreset": "Valve"
             }
           ],
           "Children": []
@@ -2088,13 +2088,18 @@
       "CustomBounds": false
     },
     "GameObjectSystems": {
-      "Sandbox.MovieMaker.MovieRecorderSystem": {
-        "DisableClientRecording": false
+      "Sandbox.SelectionSetsSystem": {
+        "Data": {
+          "SelectionSets": []
+        }
       },
       "Sandbox.Clutter.ClutterGridSystem": {
         "Storage": {
           "$blob": "d1a1b9af-65f8-4245-abbc-e6630e982ef6"
         }
+      },
+      "Sandbox.MovieMaker.MovieRecorderSystem": {
+        "DisableClientRecording": false
       }
     }
   },

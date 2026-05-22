@@ -48,7 +48,7 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 		{
 			glowMips = 1;
 			DownSampleMethod = DownSampleMethods.GaussianBlur;
-			glowIntensity = 5.0f;
+			glowIntensity = 1.75f;
 			glowSize = 3.0f;
 		}
 		else
@@ -56,7 +56,7 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 			glowMips = 0;
 			DownSampleMethod = DownSampleMethods.Box;
 			glowSize = 2.0f;
-			glowIntensity = 5.0f;
+			glowIntensity = 1.75f;
 		}
 	}
 
@@ -209,7 +209,7 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 		try
 		{
 			commandList.SetRenderTarget( maskRT );
-			commandList.Clear( Color.Transparent, true, false, false );
+			commandList.Clear( Color.Transparent);
 
 			for ( int i = 0; i < objectsToGlow.Count; i++ )
 			{
