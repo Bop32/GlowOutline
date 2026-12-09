@@ -48,7 +48,7 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 		{
 			glowMips = 1;
 			DownSampleMethod = DownSampleMethods.GaussianBlur;
-			glowIntensity = 1.75f;
+			glowIntensity = 5.0f;
 			glowSize = 3.0f;
 		}
 		else
@@ -56,7 +56,7 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 			glowMips = 0;
 			DownSampleMethod = DownSampleMethods.Box;
 			glowSize = 2.0f;
-			glowIntensity = 1.75f;
+			glowIntensity = 5.0f;
 		}
 	}
 
@@ -126,16 +126,7 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 		RenderTargetHandle blurRT = GetBlurRenderTarget();
 		try
 		{
-			for ( int i = 0; i < objectsToGlow.Count; i++ )
-			{
-				GlowObject glowObject = objectsToGlow[i];
-
-				if ( glowObject.GameObject == null ) continue;
-
-				glowObject.Renderer ??= glowObject.GameObject.GetComponent<ModelRenderer>();
-				commandList.DrawRenderer( glowObject.Renderer, stencilRenderSetup );
-			}
-
+			DrawGlowModels( false, stencilRenderSetup );
 			Composite( blurRT );
 		}
 		finally
@@ -209,20 +200,8 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 		try
 		{
 			commandList.SetRenderTarget( maskRT );
-			commandList.Clear( Color.Transparent);
-
-			for ( int i = 0; i < objectsToGlow.Count; i++ )
-			{
-				GlowObject glowObject = objectsToGlow[i];
-
-				if ( glowObject.GameObject == null ) continue;
-
-				glowObject.Renderer ??= glowObject.GameObject.GetComponent<ModelRenderer>();
-
-				commandList.Attributes.Set( GLOW_COLOR_ATTRIBUTE, glowObject.Color );
-				commandList.DrawRenderer( glowObject.Renderer, maskRenderSetup );
-			}
-
+			commandList.Clear( Color.Transparent, true, false, true );
+			DrawGlowModels( true, maskRenderSetup );
 			commandList.ClearRenderTarget();
 		}
 		catch
@@ -232,6 +211,22 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 		}
 
 		return maskRT;
+	}
+
+	private void DrawGlowModels( bool setColor, RendererSetup setup )
+	{
+		for ( int i = 0; i < objectsToGlow.Count; i++ )
+		{
+			GlowObject glowObject = objectsToGlow[i];
+
+			if ( glowObject.GameObject == null ) continue;
+
+			glowObject.Renderer ??= glowObject.GameObject.GetComponent<ModelRenderer>();
+
+			if ( setColor ) commandList.Attributes.Set( GLOW_COLOR_ATTRIBUTE, glowObject.Color );
+
+			commandList.DrawRenderer( glowObject.Renderer, setup );
+		}
 	}
 
 	private void SetTransparentColorToDefault()

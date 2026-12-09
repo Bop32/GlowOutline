@@ -1,18 +1,12 @@
-FEATURES
-{
+// composite: a standalone module, the whole shader for Borealis.Vulkan (docs/reference/borealis-standalone-modules.md).
+
+#include "sbox/pass.slangh"
+
+Mode( Forward );
+Mode( Depth );
 #include "common/features.hlsl"
-}
 
-MODES
-{
-    Forward();
-    Depth();
-}
-
-COMMON
-{
 #include "common/shared.hlsl"
-}
 
 struct VertexInput
 {
@@ -34,19 +28,18 @@ struct PixelInput
 	float2 vTexCoord : TEXCOORD0;
 };
 
-VS
+#if ( PROGRAM == VFX_PROGRAM_VS )
+[shader( "vertex" )] PixelInput MainVs( VertexInput i )
 {
-	PixelInput MainVs( VertexInput i )
-	{
-		PixelInput o;
-		o.vPositionPs = float4( i.vPositionOs.xy, 0.0f, 1.0f );
-		o.vTexCoord = i.vTexCoord;
-		return o;
-	}
+	PixelInput o;
+	o.vPositionPs = float4( i.vPositionOs.xy, 0.0f, 1.0f );
+	o.vTexCoord = i.vTexCoord;
+	return o;
 }
 
-PS
-{
+#endif // VS
+
+#if ( PROGRAM == VFX_PROGRAM_PS )
     // clang-format off
     Texture2D colorBuffer < Attribute( "SceneTexture" ); SrgbRead( true ); >;
     Texture2D _DownScaledTexture < Attribute("DownScaledTexture"); SrgbRead(true); >;
@@ -66,7 +59,7 @@ PS
     RenderState(StencilFailOp, KEEP);
     RenderState(StencilDepthFailOp, KEEP);
 
-    float4 MainPs(PixelInput i) : SV_Target0
+    [shader( "pixel" )] float4 MainPs(PixelInput i) : SV_Target0
     {
         float4 scene = colorBuffer.Sample(g_sBilinearClamp, i.vTexCoord);
         float4 glow = _DownScaledTexture.Sample(g_sBilinearClamp, i.vTexCoord);
@@ -75,4 +68,6 @@ PS
 
         return float4(result, 1);
     }
-}
+
+#endif // PS
+

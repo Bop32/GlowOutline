@@ -2,13 +2,18 @@
   "Title": "GlowOutline",
   "Type": "library",
   "Org": "bopcompany",
+  "OrgTitle": null,
   "Ident": "glow",
   "Schema": 1,
   "IncludeSourceFiles": false,
   "Resources": null,
+  "PublishUsedAssetsOnly": false,
   "PackageReferences": [],
   "EditorReferences": null,
   "Mounts": null,
   "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
   "Metadata": {}
 }

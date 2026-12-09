@@ -10,7 +10,7 @@ public sealed class Glowable : Component
 	[Property]
 	public Color GlowColor { get; set; } = Color.White;
 
-	[Property, Description( "If true, on scene load it will automatically find objects that you wnat to add on start and will glow them." )]
+	[Property, Description( "If true, on scene load it will automatically start glowing the object" )]
 	public bool AddOnStart { get; set; } = false;
 
 	public void SetColor( GlowOutline glowOutline )
