@@ -8,6 +8,9 @@ using Sandbox;
 public sealed class Glowable : Component
 {
 	[Property]
+	public GlowOutline.Visibility Visibility { get; set; } = GlowOutline.Visibility.Always;
+
+	[Property]
 	public Color GlowColor { get; set; } = Color.White;
 
 	[Property, Description( "If true, on scene load it will automatically start glowing the object" )]
@@ -27,9 +30,19 @@ public sealed class Glowable : Component
 		glowOutline.Remove( GameObject );
 	}
 
+	public void SetVisibility( GlowOutline glowOutline, GlowOutline.Visibility visibility )
+	{
+		glowOutline.SetVisibility( GameObject, visibility );
+	}
+
+	public void SetVisibility( GlowOutline glowOutline)
+	{
+		glowOutline.SetVisibility( GameObject, Visibility );
+	}
+
 	public void AddSelf( GlowOutline glowOutline )
 	{
-		glowOutline.Add( GameObject, GlowColor );
+		glowOutline.Add( GameObject, GlowColor, Visibility );
 	}
 
 	public void AddSelf( GlowOutline glowOutline, Color color )

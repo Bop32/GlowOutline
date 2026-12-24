@@ -38,12 +38,13 @@ struct PixelInput
     RenderState(StencilEnable, true);
     RenderState(StencilRef, 1);
 
-    RenderState(StencilFunc, LESS);
+    RenderState(StencilFunc, ALWAYS);
 
     RenderState(StencilPassOp, REPLACE);
     RenderState(StencilFailOp, REPLACE);
     RenderState(StencilDepthFailOp, REPLACE);
     RenderState(StencilWriteMask, 1);
+
 
     [shader( "pixel" )] float4 MainPs(PixelInput i) : SV_Target0
     {

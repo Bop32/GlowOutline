@@ -6,16 +6,24 @@ using Sandbox.Rendering;
 [Icon( "Accessibility_New" )]
 public sealed class GlowOutline : BasePostProcess<GlowOutline>
 {
-	public enum DownSampleMethods : byte
+	private enum DownSampleMethods : byte
 	{
 		Box = 0,
 		GaussianBlur = 1,
 	}
 
-	public enum OutlinePresets : byte
+	private enum OutlinePresets : byte
 	{
 		Valve,
 		Regular,
+	}
+
+	public enum Visibility : byte
+	{
+		Always,
+		ThroughWalls,
+		Visible,
+		Unknown,
 	}
 
 	[Property, Feature( "Glow Settings" ), Title( "Default Color" )]
@@ -34,6 +42,9 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 	private readonly bool autoFindGlowables = false;
 
 	[Header( "Glow Rendering" )]
+
+	[Property, Title( "Default Visiblity" ), Description( "When you want the glow to show" ), Feature( "Glow Settings" )]
+	private Visibility DefaultVisibility { get; set; } = Visibility.ThroughWalls;
 
 	[Property, Title( "Glow Types" ), Description( "Changes the downsample method that is used to create different outline effects." ), Feature( "Glow Settings" )]
 	private DownSampleMethods DownSampleMethod { get; set; } = DownSampleMethods.GaussianBlur;
@@ -68,10 +79,12 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 	private const string TMP_RENDER_TARGET = "TmpRT";
 
 	private const string GLOW_COLOR_ATTRIBUTE = "GlowColor";
+	private const string GLOW_VISIBLITY_ATTRIBUTE = "Visiblity";
 
 	private readonly Material maskMaterial = Material.FromShader( "shaders/Mask.shader" );
 	private readonly Material compositeMaterial = Material.FromShader( "shaders/Composite.shader" );
 	private readonly Material stencilMaterial = Material.FromShader( "shaders/Stencil.shader" );
+
 	private readonly CommandList commandList = new( "GlowOutline" );
 
 	RendererSetup maskRenderSetup = default;
@@ -215,6 +228,8 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 
 	private void DrawGlowModels( bool setColor, RendererSetup setup )
 	{
+		commandList.Attributes.Set( GLOW_VISIBLITY_ATTRIBUTE, (int)DefaultVisibility );
+
 		for ( int i = 0; i < objectsToGlow.Count; i++ )
 		{
 			GlowObject glowObject = objectsToGlow[i];
@@ -224,6 +239,8 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 			glowObject.Renderer ??= glowObject.GameObject.GetComponent<ModelRenderer>();
 
 			if ( setColor ) commandList.Attributes.Set( GLOW_COLOR_ATTRIBUTE, glowObject.Color );
+
+			commandList.Attributes.Set( GLOW_VISIBLITY_ATTRIBUTE, (int)glowObject.Visibility);
 
 			commandList.DrawRenderer( glowObject.Renderer, setup );
 		}
@@ -255,6 +272,21 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 	}
 
 	/// <summary>
+	/// Changes when to render the glow on a GameObject.
+	/// </summary>
+
+	public void SetVisibility( GameObject item, Visibility visibility )
+	{
+		for ( int i = 0; i < objectsToGlow.Count; i++ )
+		{
+			if ( objectsToGlow[i].GameObject != item ) continue;
+
+			objectsToGlow[i].Visibility = visibility;
+			break;
+		}
+	}
+
+	/// <summary>
 	/// Returns the GlowObject for a specific GameObject if it exists.
 	/// </summary>
 
@@ -265,7 +297,7 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 			if ( objectsToGlow[i].GameObject == item ) return objectsToGlow[i];
 		}
 
-		return new GlowObject( null, null, null );
+		return new GlowObject( null, null, Visibility.Unknown, null);
 	}
 
 	public List<GlowObject> GlowingObjects()
@@ -285,13 +317,13 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 	/// Tries to add a GameObject with a specific glow color. 
 	/// Returns false if the GameObject is already present.
 	/// </summary>
-	public bool TryAdd( GameObject item, Color color )
+	public bool TryAdd( GameObject item, Color color, Visibility visibility = Visibility.Always )
 	{
 		bool itemExists = Contains( item );
 
 		if ( itemExists ) return false;
 
-		Add( item, color );
+		Add( item, color, visibility);
 
 		return true;
 	}
@@ -308,9 +340,9 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 	/// <summary>
 	/// Adds a GameObject with the specified glow color and associated ModelRenderer.
 	/// </summary>
-	public void Add( GameObject item, Color color )
+	public void Add( GameObject item, Color color, Visibility visibility = Visibility.Always )
 	{
-		objectsToGlow.Add( new GlowObject( item, color, item.GetComponent<ModelRenderer>() ) );
+		objectsToGlow.Add( new GlowObject( item, color, visibility, item.GetComponent<ModelRenderer>() ) );
 	}
 
 	/// <summary>
@@ -382,12 +414,15 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 //WARNING: If you add / remove any fields from this class, it will remove all objects in the list.
 public class GlowObject
 {
+	[Title( "Object" )]
 	public GameObject GameObject { get; set; }
 	[Hide]
 	public Renderer Renderer { get; set; }
 
-	[Description( "If kept transparent (#00000000) it will set it to default color automatically" )]
+	[Title( "Color" ), Description( "If kept transparent (#00000000) it will set it to default color automatically" )]
 	public Color Color { get; set; } = Color.White;
+
+	public GlowOutline.Visibility Visibility { get; set; } = GlowOutline.Visibility.Always;
 
 	public GlowObject()
 	{
@@ -399,10 +434,11 @@ public class GlowObject
 		Color = color;
 	}
 
-	public GlowObject( GameObject gameObject, Color color, Renderer renderer )
+	public GlowObject( GameObject gameObject, Color color, GlowOutline.Visibility visibility, Renderer renderer )
 	{
 		Color = color;
 		GameObject = gameObject;
 		Renderer = renderer;
+		Visibility = visibility;
 	}
 }
