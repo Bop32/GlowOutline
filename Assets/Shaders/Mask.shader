@@ -47,10 +47,10 @@ struct PixelInput
     float FarthestSceneDist( float2 ss )
     {
         float farthest = 0;
-
-        for ( int x = -2; x <= 2; x++ )
+        // If you want to make it more accurate increase 4 to something higher.
+        for ( int x = -4; x <= 4; x++ )
         {
-            for ( int y = -2; y <= 2; y++ )
+            for ( int y = -4; y <= 4; y++ )
             {
                 farthest = max( farthest, Depth::GetLinear( ss + float2( x, y ) ) );
             }

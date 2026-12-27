@@ -283,8 +283,8 @@
       "__version": 2,
       "Flags": 0,
       "Name": "Camera",
-      "Position": "176.378342,0,242.631104",
-      "Rotation": "0,0,0,1",
+      "Position": "838.537903,-59.5432167,107.082504",
+      "Rotation": "0.00764747662,0.123569161,-0.0612948202,0.99041152",
       "Scale": "1,1,1",
       "Tags": "",
       "Enabled": true,
@@ -303,8 +303,8 @@
           "ClearFlags": "All",
           "DisableAntiAliasing": false,
           "EnablePostProcessing": true,
-          "FieldOfView": 90,
-          "FovAxis": "Horizontal",
+          "FieldOfView": 58.71551,
+          "FovAxis": "Vertical",
           "IsMainCamera": true,
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
@@ -316,7 +316,7 @@
           "OrthographicHeight": 1204,
           "PostProcessAnchor": null,
           "Priority": 1,
-          "RenderExcludeTags": "",
+          "RenderExcludeTags": "viewer",
           "RenderTags": "",
           "RenderTexture": null,
           "TargetEye": "None",
@@ -390,8 +390,191 @@
           "DownSampleMethod": "Box",
           "glowIntensity": 10,
           "glowMips": 0,
-          "glowSize": 4,
-          "objectsToGlow": [],
+          "glowSize": 3,
+          "objectsToGlow": [
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "50df29cb-31c6-4e97-be30-e79a1983b234"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "36a55b45-57f2-40b7-bd6c-5dab9c1f8667",
+                "go": "50df29cb-31c6-4e97-be30-e79a1983b234",
+                "component_type": "ModelRenderer"
+              },
+              "Color": "0,1,0.33333,1",
+              "Visibility": "ThroughWalls"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "76dffcca-acf9-4cd3-9283-bd4db0b1790c"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "61ba5011-f645-417d-8cdf-ae87879f806a",
+                "go": "76dffcca-acf9-4cd3-9283-bd4db0b1790c",
+                "component_type": "ModelRenderer"
+              },
+              "Color": "1,0,0,1",
+              "Visibility": "ThroughWalls"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "021805b5-d886-4f09-8d5c-ba983e9842a6"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "ec033cee-c8ee-4b49-8114-1657247253f4",
+                "go": "021805b5-d886-4f09-8d5c-ba983e9842a6",
+                "component_type": "ModelRenderer"
+              },
+              "Color": "1,0,0,1",
+              "Visibility": "ThroughWalls"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "4e134bee-e843-433d-b52d-1569818464fe"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "e4aea8f2-5432-4ff9-b2fc-286c31c3ceef",
+                "go": "4e134bee-e843-433d-b52d-1569818464fe",
+                "component_type": "ModelRenderer"
+              },
+              "Color": "1,1,1,1",
+              "Visibility": "ThroughWalls"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "7885b01d-fd04-4aa2-ba53-e779535592de"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "b3eeb2ec-09f9-4f70-8906-8cf98577082e",
+                "go": "7885b01d-fd04-4aa2-ba53-e779535592de",
+                "component_type": "ModelRenderer"
+              },
+              "Color": "1,0,0.96667,1",
+              "Visibility": "ThroughWalls"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "6364659d-5ca8-4d63-aa83-38d8d2e52d93"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "fbb83199-b887-467f-9196-b3ab766b61c5",
+                "go": "6364659d-5ca8-4d63-aa83-38d8d2e52d93",
+                "component_type": "ModelRenderer"
+              },
+              "Color": "0.96667,1,0,1",
+              "Visibility": "Visible"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "3c38e7bb-dde5-487a-8994-0ad390e3ecf9"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "f81ac2ef-86e6-4f08-bd76-95329f7dbf6d",
+                "go": "3c38e7bb-dde5-487a-8994-0ad390e3ecf9",
+                "component_type": "ModelRenderer"
+              },
+              "Color": "0.96667,1,0,1",
+              "Visibility": "Visible"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "3036ef86-8dcb-4925-9614-8b1850f47a0b"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "89725780-5e41-4e11-8545-28ec083cedd1",
+                "go": "3036ef86-8dcb-4925-9614-8b1850f47a0b",
+                "component_type": "ModelRenderer"
+              },
+              "Color": "0.96667,1,0,1",
+              "Visibility": "Visible"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "555e76a2-c813-429f-8132-ff1654b8d82c"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "d05aa1c7-4740-4153-b4a5-5adfe9648894",
+                "go": "555e76a2-c813-429f-8132-ff1654b8d82c",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "Color": "0,1,0.73333,1",
+              "Visibility": "Visible"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "6b3dc6b0-002d-44be-8fb5-2c1c83b1414f"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "9b8c9587-a6c2-4a39-b5a2-28759da2c7b6",
+                "go": "6b3dc6b0-002d-44be-8fb5-2c1c83b1414f",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "Color": "1,0.66667,0,1",
+              "Visibility": "Visible"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "74be1757-4435-4564-bd2e-3e0b52409180"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "ad3f2121-0159-420e-b1f9-1543e5595c48",
+                "go": "74be1757-4435-4564-bd2e-3e0b52409180",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "Color": "0.50419,0.42791,1,1",
+              "Visibility": "Always"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "b966d8c9-6e1d-437b-bc37-de5bc266b40e"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "ab033d10-8d11-4cc2-aa46-d76e5aae9e10",
+                "go": "b966d8c9-6e1d-437b-bc37-de5bc266b40e",
+                "component_type": "ModelRenderer"
+              },
+              "Color": "1,0.51628,0.96775,1",
+              "Visibility": "Always"
+            },
+            {
+              "GameObject": {
+                "_type": "gameobject",
+                "go": "8f4bc443-a8e1-45b0-b4e2-01a5dd629f5e"
+              },
+              "Renderer": {
+                "_type": "component",
+                "component_id": "9115f635-d6d2-4ae3-a775-ed5f86651e30",
+                "go": "8f4bc443-a8e1-45b0-b4e2-01a5dd629f5e",
+                "component_type": "ModelRenderer"
+              },
+              "Color": "0.88574,1,0.68837,1",
+              "Visibility": "Always"
+            }
+          ],
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
           "OnComponentEnabled": null,
@@ -1083,6 +1266,42 @@
               "OnComponentStart": null,
               "OnComponentUpdate": null,
               "Visibility": "ThroughWalls"
+            },
+            {
+              "__type": "Sandbox.Rigidbody",
+              "__guid": "3a31aae4-c679-4686-987b-445d06dcbf7b",
+              "__enabled": true,
+              "Flags": 0,
+              "AngularDamping": 0,
+              "EnableImpactDamage": true,
+              "EnhancedCcd": false,
+              "Gravity": true,
+              "GravityScale": 1,
+              "ImpactDamage": 0,
+              "InertiaScale": 1,
+              "LinearDamping": 0,
+              "Locking": {
+                "X": false,
+                "Y": false,
+                "Z": false,
+                "Pitch": false,
+                "Yaw": false,
+                "Roll": false
+              },
+              "MassCenterOverride": "0,0,0",
+              "MassOverride": 0,
+              "MinImpactDamageSpeed": 500,
+              "MotionEnabled": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "OverrideMassCenter": false,
+              "RigidbodyFlags": 0,
+              "SleepThreshold": 2,
+              "StartAsleep": true
             }
           ],
           "Children": []
@@ -1285,8 +1504,8 @@
           "__version": 2,
           "Flags": 0,
           "Name": "water_drum_01",
-          "Position": "-198.138672,-10.9656677,1.83330826E-08",
-          "Rotation": "0,0,0,1",
+          "Position": "-200.314819,-13.9728889,0.151374817",
+          "Rotation": "0.00159124914,0.00180157274,-0.00547797512,0.999982119",
           "Scale": "2,2,2",
           "Tags": "",
           "Enabled": true,
@@ -1394,6 +1613,42 @@
               "OnComponentStart": null,
               "OnComponentUpdate": null,
               "Visibility": "Visible"
+            },
+            {
+              "__type": "Sandbox.Rigidbody",
+              "__guid": "f6c21ab2-ddeb-41d6-abc4-b37b9a58d2ff",
+              "__enabled": true,
+              "Flags": 0,
+              "AngularDamping": 0,
+              "EnableImpactDamage": true,
+              "EnhancedCcd": false,
+              "Gravity": true,
+              "GravityScale": 0.9,
+              "ImpactDamage": 15,
+              "InertiaScale": 1,
+              "LinearDamping": 0,
+              "Locking": {
+                "X": false,
+                "Y": false,
+                "Z": false,
+                "Pitch": false,
+                "Yaw": false,
+                "Roll": false
+              },
+              "MassCenterOverride": "0,0,0",
+              "MassOverride": 7.5,
+              "MinImpactDamageSpeed": 700,
+              "MotionEnabled": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "OverrideMassCenter": false,
+              "RigidbodyFlags": 0,
+              "SleepThreshold": 2,
+              "StartAsleep": true
             }
           ],
           "Children": []
@@ -1403,8 +1658,8 @@
           "__version": 2,
           "Flags": 0,
           "Name": "water_drum_01 (2)",
-          "Position": "-198.138672,-45.896019,1.83330826E-08",
-          "Rotation": "0,0,0,1",
+          "Position": "-197.69577,-61.9556313,0.0521125793",
+          "Rotation": "0.00166473526,0.0012062469,-0.0369142294,0.999316335",
           "Scale": "2,2,2",
           "Tags": "",
           "Enabled": true,
@@ -1557,8 +1812,8 @@
           "__version": 2,
           "Flags": 0,
           "Name": "water_drum_01 (1)",
-          "Position": "-197.385498,21.1797943,3.83303041E-06",
-          "Rotation": "0,0,0,1",
+          "Position": "-195.445435,33.786293,-0.0227470398",
+          "Rotation": "0.000122237063,-0.00046501559,0.0458595119,0.998947859",
           "Scale": "2,2,2",
           "Tags": "",
           "Enabled": true,
@@ -1744,7 +1999,7 @@
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "9b73be3d-7fe5-4ae1-a47a-0c5dc0c2850f",
+                "Id": "6acea1a5-319c-4970-ac0e-e1a602bb2aea",
                 "Path": "models/rust_animals/bear/bear.vmdl"
               },
               "Morphs": {},
@@ -1827,7 +2082,7 @@
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "b20d9270-33af-4ba2-98f8-f68e6a38b328",
+                "Id": "d624446c-7478-4eaf-a8f3-4448d01fd908",
                 "Path": "models/rust_animals/crocodile/crocodile.vmdl"
               },
               "Morphs": {},
@@ -1967,7 +2222,7 @@
               "IsStatic": false,
               "MaterialGroup": null,
               "Model": {
-                "Id": "1b865834-d947-4f1d-b5b1-337908cdd318",
+                "Id": "05d80667-928d-4d76-8e23-01a347225b1d",
                 "Path": "model 3d/scp/scp-unity-scp-939/source/scp_939.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2004,7 +2259,7 @@
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "1b865834-d947-4f1d-b5b1-337908cdd318",
+                "Id": "05d80667-928d-4d76-8e23-01a347225b1d",
                 "Path": "model 3d/scp/scp-unity-scp-939/source/scp_939.vmdl"
               },
               "Morphs": {},
@@ -2041,7 +2296,7 @@
               "Friction": null,
               "IsTrigger": false,
               "Model": {
-                "Id": "1b865834-d947-4f1d-b5b1-337908cdd318",
+                "Id": "05d80667-928d-4d76-8e23-01a347225b1d",
                 "Path": "model 3d/scp/scp-unity-scp-939/source/scp_939.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2073,6 +2328,42 @@
               "OnComponentStart": null,
               "OnComponentUpdate": null,
               "Visibility": "Always"
+            },
+            {
+              "__type": "Sandbox.Rigidbody",
+              "__guid": "f03797c6-a949-4882-9cb7-fc9370496baa",
+              "__enabled": true,
+              "Flags": 0,
+              "AngularDamping": 0,
+              "EnableImpactDamage": true,
+              "EnhancedCcd": false,
+              "Gravity": true,
+              "GravityScale": 1,
+              "ImpactDamage": 0,
+              "InertiaScale": 1,
+              "LinearDamping": 0,
+              "Locking": {
+                "X": false,
+                "Y": false,
+                "Z": false,
+                "Pitch": false,
+                "Yaw": false,
+                "Roll": false
+              },
+              "MassCenterOverride": "0,0,0",
+              "MassOverride": 0,
+              "MinImpactDamageSpeed": 500,
+              "MotionEnabled": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "OverrideMassCenter": false,
+              "RigidbodyFlags": 0,
+              "SleepThreshold": 2,
+              "StartAsleep": true
             }
           ],
           "Children": []
@@ -2106,7 +2397,7 @@
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "0f06c969-5e97-452c-abc2-95476c80bc7d",
+                "Id": "41e739de-d3eb-4c2e-8f24-3b105dce59ad",
                 "Path": "models/subzero-studios/games/scallywags/shark/shark.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2168,7 +2459,7 @@
               "IsStatic": false,
               "MaterialGroup": null,
               "Model": {
-                "Id": "64672a06-d62b-4a4b-8757-478869321470",
+                "Id": "92f320f5-c32e-4d28-a1a6-3d0f0011c8a2",
                 "Path": "models/silicone_duck.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2196,7 +2487,7 @@
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "64672a06-d62b-4a4b-8757-478869321470",
+                "Id": "92f320f5-c32e-4d28-a1a6-3d0f0011c8a2",
                 "Path": "models/silicone_duck.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2224,7 +2515,7 @@
               "Friction": null,
               "IsTrigger": false,
               "Model": {
-                "Id": "64672a06-d62b-4a4b-8757-478869321470",
+                "Id": "92f320f5-c32e-4d28-a1a6-3d0f0011c8a2",
                 "Path": "models/silicone_duck.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2256,6 +2547,42 @@
               "OnComponentStart": null,
               "OnComponentUpdate": null,
               "Visibility": "Always"
+            },
+            {
+              "__type": "Sandbox.Rigidbody",
+              "__guid": "32c5915e-a504-4b37-8a35-5f88a4f7f071",
+              "__enabled": true,
+              "Flags": 0,
+              "AngularDamping": 0,
+              "EnableImpactDamage": true,
+              "EnhancedCcd": false,
+              "Gravity": true,
+              "GravityScale": 1,
+              "ImpactDamage": 25,
+              "InertiaScale": 1,
+              "LinearDamping": 0,
+              "Locking": {
+                "X": false,
+                "Y": false,
+                "Z": false,
+                "Pitch": false,
+                "Yaw": false,
+                "Roll": false
+              },
+              "MassCenterOverride": "0,0,0",
+              "MassOverride": 0,
+              "MinImpactDamageSpeed": 750,
+              "MotionEnabled": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "OverrideMassCenter": false,
+              "RigidbodyFlags": 0,
+              "SleepThreshold": 2,
+              "StartAsleep": true
             }
           ],
           "Children": []
@@ -2347,7 +2674,7 @@
       "__version": 2,
       "Flags": 0,
       "Name": "Player Controller",
-      "Position": "0,0,0",
+      "Position": "958.74115,-74.4787521,0",
       "Rotation": "0,0,0,1",
       "Scale": "1,1,1",
       "Tags": "",
@@ -2464,7 +2791,7 @@
             "Yaw": true,
             "Roll": true
           },
-          "MassCenterOverride": "0,0,36",
+          "MassCenterOverride": "0,0,0",
           "MassOverride": 500,
           "MinImpactDamageSpeed": 500,
           "MotionEnabled": true,
@@ -2567,7 +2894,7 @@
           "Flags": 0,
           "Name": "Body",
           "Position": "0,0,0",
-          "Rotation": "0,0,0,1",
+          "Rotation": "0,0,0.100873232,0.994899035",
           "Scale": "1,1,1",
           "Tags": "",
           "Enabled": true,
@@ -2611,7 +2938,35 @@
               "OnComponentUpdate": null,
               "Parameters": {
                 "floats": {
-                  "scale_heel": 0
+                  "scale_heel": 0,
+                  "move_rotationspeed": 0,
+                  "skid_x": 0,
+                  "skid_y": 0,
+                  "move_groundspeed": 0,
+                  "move_x": 0,
+                  "move_y": 0,
+                  "move_z": 0,
+                  "wish_groundspeed": 0,
+                  "wish_x": 0,
+                  "wish_y": 0,
+                  "wish_z": 0,
+                  "duck": 0,
+                  "aim_eyes_weight": 1,
+                  "aim_head_weight": 1,
+                  "aim_body_weight": 1
+                },
+                "ints": {
+                  "sit": 0
+                },
+                "bools": {
+                  "b_swim": false,
+                  "b_climb": false,
+                  "b_grounded": true
+                },
+                "vectors": {
+                  "aim_eyes": "0.918380439,-0.310171485,-0.245706245",
+                  "aim_head": "0.918380439,-0.310171485,-0.245706245",
+                  "aim_body": "0.918380439,-0.310171485,-0.245706245"
                 }
               },
               "PlaybackRate": 1,
@@ -2681,7 +3036,7 @@
               "__guid": "71df3cd5-c209-4c15-a0fe-24b941100d05",
               "__enabled": true,
               "Flags": 1,
-              "Center": "0,0,18",
+              "Center": "0,0,18.5",
               "ColliderFlags": 0,
               "Elasticity": 0,
               "Friction": 0,
@@ -2697,7 +3052,7 @@
               "OnTriggerEnter": null,
               "OnTriggerExit": null,
               "RollingResistance": null,
-              "Scale": "16,16,36",
+              "Scale": "16,16,35",
               "Static": false,
               "Surface": null,
               "SurfaceVelocity": "0,0,0"

@@ -36,7 +36,7 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 	private float glowSize = 5.0f;
 
 	[Property, Range( 0.25f, 10.0f ), Step( 0.25f ), Description( "How bright you want the glow to be." ), Feature( "Glow Settings" )]
-	private float glowIntensity = 5.0f;
+	private float glowIntensity = 10.0f;
 
 	[Property, Feature( "Glow Settings" ), Description( "If enabled, automatically finds all objects with a `Glowable` component and applies a glow effect." )]
 	private readonly bool autoFindGlowables = false;
@@ -59,15 +59,15 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 		{
 			glowMips = 1;
 			DownSampleMethod = DownSampleMethods.GaussianBlur;
-			glowIntensity = 5.0f;
-			glowSize = 3.0f;
+			glowIntensity = 10.0f;
+			glowSize = 8.0f;
 		}
 		else
 		{
 			glowMips = 0;
 			DownSampleMethod = DownSampleMethods.Box;
-			glowSize = 2.0f;
-			glowIntensity = 5.0f;
+			glowSize = 3.0f;
+			glowIntensity = 10.0f;
 		}
 	}
 
