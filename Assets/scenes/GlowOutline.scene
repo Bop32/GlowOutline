@@ -157,8 +157,8 @@
           "OnComponentUpdate": null,
           "SkyIndirectLighting": true,
           "SkyMaterial": {
-            "Id": "e05fd285-6edd-4c7b-9b31-8a41a0265c3e",
-            "Path": "materials/skybox/skybox_day_01.vmat"
+            "Id": "f26c3253-1b8d-4091-bc8a-c7ee6e107bbb",
+            "Path": "materials/skybox/skybox_workshop.vmat"
           },
           "Tint": "1,1,1,1"
         },
@@ -388,7 +388,7 @@
           "defaultGlowColor": "0.1,0.32,0.79,1",
           "DefaultVisibility": "Always",
           "DownSampleMethod": "Box",
-          "glowIntensity": 10,
+          "glowIntensity": 15,
           "glowMips": 0,
           "glowSize": 3,
           "objectsToGlow": [
@@ -1999,7 +1999,7 @@
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "6acea1a5-319c-4970-ac0e-e1a602bb2aea",
+                "Id": "c4e2415e-31fb-423d-a40c-a2bf4e93df53",
                 "Path": "models/rust_animals/bear/bear.vmdl"
               },
               "Morphs": {},
@@ -2082,7 +2082,7 @@
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d624446c-7478-4eaf-a8f3-4448d01fd908",
+                "Id": "47704724-1e61-4a58-98bd-59aec6e3d80a",
                 "Path": "models/rust_animals/crocodile/crocodile.vmdl"
               },
               "Morphs": {},
@@ -2222,7 +2222,7 @@
               "IsStatic": false,
               "MaterialGroup": null,
               "Model": {
-                "Id": "05d80667-928d-4d76-8e23-01a347225b1d",
+                "Id": "d380d227-72f8-4120-b5c9-6af5a7ebde9e",
                 "Path": "model 3d/scp/scp-unity-scp-939/source/scp_939.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2259,7 +2259,7 @@
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "05d80667-928d-4d76-8e23-01a347225b1d",
+                "Id": "d380d227-72f8-4120-b5c9-6af5a7ebde9e",
                 "Path": "model 3d/scp/scp-unity-scp-939/source/scp_939.vmdl"
               },
               "Morphs": {},
@@ -2296,7 +2296,7 @@
               "Friction": null,
               "IsTrigger": false,
               "Model": {
-                "Id": "05d80667-928d-4d76-8e23-01a347225b1d",
+                "Id": "d380d227-72f8-4120-b5c9-6af5a7ebde9e",
                 "Path": "model 3d/scp/scp-unity-scp-939/source/scp_939.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2397,7 +2397,7 @@
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "41e739de-d3eb-4c2e-8f24-3b105dce59ad",
+                "Id": "ed85c341-3fef-4e60-ae8e-1cb6cb98706b",
                 "Path": "models/subzero-studios/games/scallywags/shark/shark.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2459,7 +2459,7 @@
               "IsStatic": false,
               "MaterialGroup": null,
               "Model": {
-                "Id": "92f320f5-c32e-4d28-a1a6-3d0f0011c8a2",
+                "Id": "8cf83775-4ba7-4742-a296-cd0facddf094",
                 "Path": "models/silicone_duck.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2487,7 +2487,7 @@
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "92f320f5-c32e-4d28-a1a6-3d0f0011c8a2",
+                "Id": "8cf83775-4ba7-4742-a296-cd0facddf094",
                 "Path": "models/silicone_duck.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2515,7 +2515,7 @@
               "Friction": null,
               "IsTrigger": false,
               "Model": {
-                "Id": "92f320f5-c32e-4d28-a1a6-3d0f0011c8a2",
+                "Id": "8cf83775-4ba7-4742-a296-cd0facddf094",
                 "Path": "models/silicone_duck.vmdl"
               },
               "OnComponentDestroy": null,
@@ -2628,6 +2628,86 @@
               "Scale": 0.3,
               "TextScope": {
                 "Text": "Renders outline always\n",
+                "TextColor": "0,0,0,1",
+                "FontName": "Poppins",
+                "FontSize": 57.356586,
+                "FontWeight": 800,
+                "FontItalic": false,
+                "FontVariantNumeric": "Normal",
+                "LineHeight": 1,
+                "LetterSpacing": 0,
+                "WordSpacing": 0,
+                "FilterMode": "Bilinear",
+                "FontSmooth": "Auto",
+                "Outline": {
+                  "Enabled": false,
+                  "Size": 4,
+                  "Color": "0,0,1,1"
+                },
+                "Shadow": {
+                  "Enabled": false,
+                  "Size": 4,
+                  "Color": "0,0,0,1",
+                  "Offset": "4,4"
+                },
+                "OutlineUnder": {
+                  "Enabled": false,
+                  "Size": 4,
+                  "Color": "0,1,0,1"
+                },
+                "ShadowUnder": {
+                  "Enabled": false,
+                  "Size": 4,
+                  "Color": "0,0,0,1",
+                  "Offset": "4,4"
+                }
+              },
+              "VerticalAlignment": "Center"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "49209e92-e4a3-445e-b037-5bf4a92d5320",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Text",
+          "Position": "443.567535,-1116.06775,117.607986",
+          "Rotation": "0,-0,-0.707106769,0.707106769",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.TextRenderer",
+              "__guid": "cebd8086-fdb2-435f-a527-9c3e37474ac1",
+              "__enabled": true,
+              "Flags": 0,
+              "__version": 2,
+              "Billboard": "None",
+              "BlendMode": "Normal",
+              "FogStrength": 1,
+              "HorizontalAlignment": "Center",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "Scale": 0.3,
+              "TextScope": {
+                "Text": "Works with any amount of objects (within reason).\nClick the cube and change how many you want to spawn.",
                 "TextColor": "0,0,0,1",
                 "FontName": "Poppins",
                 "FontSize": 57.356586,
@@ -2791,7 +2871,7 @@
             "Yaw": true,
             "Roll": true
           },
-          "MassCenterOverride": "0,0,0",
+          "MassCenterOverride": "0,0,36",
           "MassOverride": 500,
           "MinImpactDamageSpeed": 500,
           "MotionEnabled": true,
@@ -2937,6 +3017,14 @@
               "OnComponentStart": null,
               "OnComponentUpdate": null,
               "Parameters": {
+                "bools": {
+                  "b_swim": false,
+                  "b_climb": false,
+                  "b_grounded": true
+                },
+                "ints": {
+                  "sit": 0
+                },
                 "floats": {
                   "scale_heel": 0,
                   "move_rotationspeed": 0,
@@ -2954,14 +3042,6 @@
                   "aim_eyes_weight": 1,
                   "aim_head_weight": 1,
                   "aim_body_weight": 1
-                },
-                "ints": {
-                  "sit": 0
-                },
-                "bools": {
-                  "b_swim": false,
-                  "b_climb": false,
-                  "b_grounded": true
                 },
                 "vectors": {
                   "aim_eyes": "0.918380439,-0.310171485,-0.245706245",
@@ -3036,7 +3116,7 @@
               "__guid": "71df3cd5-c209-4c15-a0fe-24b941100d05",
               "__enabled": true,
               "Flags": 1,
-              "Center": "0,0,18.5",
+              "Center": "0,0,18",
               "ColliderFlags": 0,
               "Elasticity": 0,
               "Friction": 0,
@@ -3052,7 +3132,7 @@
               "OnTriggerEnter": null,
               "OnTriggerExit": null,
               "RollingResistance": null,
-              "Scale": "16,16,35",
+              "Scale": "16,16,36",
               "Static": false,
               "Surface": null,
               "SurfaceVelocity": "0,0,0"
@@ -3061,6 +3141,468 @@
           "Children": []
         }
       ]
+    },
+    {
+      "__guid": "089a639a-35b9-4c5e-9b28-258dbd580973",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Cube",
+      "Position": "418.69751,-1649.07788,732.899658",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "b15c0b10-ec26-47c8-a9e8-19da57befdab",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LightmapOffset": null,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "AddGlow",
+          "__guid": "6f52d150-9710-4ca2-8a65-de98963bf07c",
+          "__enabled": true,
+          "Flags": 0,
+          "camera": {
+            "_type": "component",
+            "component_id": "6164fa67-304e-4176-91f4-eb07310d9e0d",
+            "go": "72a1d897-fdee-472b-987b-9a7651bb7a96",
+            "component_type": "CameraComponent"
+          },
+          "center": {
+            "_type": "gameobject",
+            "go": "089a639a-35b9-4c5e-9b28-258dbd580973"
+          },
+          "Count": 100,
+          "objectsToGlow": [
+            {
+              "_type": "gameobject",
+              "go": "35f1c34f-7640-4079-baa7-32c50d1e0cab"
+            },
+            {
+              "_type": "gameobject",
+              "go": "9ea0486e-f84b-4265-8d3d-a3855509ee8e"
+            },
+            {
+              "_type": "gameobject",
+              "go": "9d850e28-38ce-404d-8633-ba007245ac8c"
+            },
+            {
+              "_type": "gameobject",
+              "go": "a93e7a9b-b574-49f3-8d67-16a65f3cbc24"
+            },
+            {
+              "_type": "gameobject",
+              "go": "8f4bc443-a8e1-45b0-b4e2-01a5dd629f5e"
+            },
+            {
+              "_type": "gameobject",
+              "go": "b966d8c9-6e1d-437b-bc37-de5bc266b40e"
+            }
+          ],
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "parent": {
+            "_type": "gameobject",
+            "go": "089a639a-35b9-4c5e-9b28-258dbd580973"
+          }
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "9d850e28-38ce-404d-8633-ba007245ac8c",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "present_1",
+      "Position": "260.516296,-383.921661,-48.9585953",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "02f62d70-fe0e-4589-9919-861faa308e2d",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "Health": 0,
+          "IsStatic": true,
+          "MaterialGroup": null,
+          "Model": {
+            "Id": "3db2eefd-cb44-4791-a032-daec4cd2ba6e",
+            "Path": "fbx/lobby_newyear/present_1.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnGibsCreated": null,
+          "OnPropBreak": null,
+          "OnPropTakeDamage": null,
+          "StartAsleep": false,
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "52325a01-925a-4931-8479-27c837ace41c",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LightmapOffset": null,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": {
+            "Id": "3db2eefd-cb44-4791-a032-daec4cd2ba6e",
+            "Path": "fbx/lobby_newyear/present_1.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelCollider",
+          "__guid": "779e8014-e15e-47c5-b7f4-bb81b5f2128c",
+          "__enabled": false,
+          "Flags": 0,
+          "ColliderFlags": 0,
+          "Elasticity": null,
+          "Friction": null,
+          "IsTrigger": false,
+          "Model": {
+            "Id": "3db2eefd-cb44-4791-a032-daec4cd2ba6e",
+            "Path": "fbx/lobby_newyear/present_1.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnObjectTriggerEnter": null,
+          "OnObjectTriggerExit": null,
+          "OnTriggerEnter": null,
+          "OnTriggerExit": null,
+          "RollingResistance": null,
+          "Static": true,
+          "Surface": null,
+          "SurfaceVelocity": "0,0,0"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "9ea0486e-f84b-4265-8d3d-a3855509ee8e",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "pitchfork_tr",
+      "Position": "216.197266,-382.387482,-28.8975277",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "6282d2e8-65bb-47d8-8c0d-a6c634655916",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LightmapOffset": null,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": {
+            "Id": "781f638a-01f2-45ce-9294-22015fbd54d7",
+            "Path": "fbx/level_1/pitchfork_tr.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "35f1c34f-7640-4079-baa7-32c50d1e0cab",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "m41a_rifle",
+      "Position": "215.521805,-342.913635,-51.9127655",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "0e57cc18-246a-422f-b218-92fef772fcf5",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "Health": 0,
+          "IsStatic": true,
+          "MaterialGroup": null,
+          "Model": {
+            "Id": "0a2ae607-691c-4b7f-9fc6-f8a8775255b2",
+            "Path": "objects/m41a_rifle.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnGibsCreated": null,
+          "OnPropBreak": null,
+          "OnPropTakeDamage": null,
+          "StartAsleep": false,
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "bc79fb52-db5c-49d5-a7e4-6b8c888ef9ab",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LightmapOffset": null,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": {
+            "Id": "0a2ae607-691c-4b7f-9fc6-f8a8775255b2",
+            "Path": "objects/m41a_rifle.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelCollider",
+          "__guid": "b540e83d-0cdf-4a4e-b464-51f01c1ad5fe",
+          "__enabled": false,
+          "Flags": 0,
+          "ColliderFlags": 0,
+          "Elasticity": null,
+          "Friction": null,
+          "IsTrigger": false,
+          "Model": {
+            "Id": "0a2ae607-691c-4b7f-9fc6-f8a8775255b2",
+            "Path": "objects/m41a_rifle.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnObjectTriggerEnter": null,
+          "OnObjectTriggerExit": null,
+          "OnTriggerEnter": null,
+          "OnTriggerExit": null,
+          "RollingResistance": null,
+          "Static": true,
+          "Surface": null,
+          "SurfaceVelocity": "0,0,0"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "a93e7a9b-b574-49f3-8d67-16a65f3cbc24",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "present_9",
+      "Position": "65.5684967,-423.554596,-29.6492786",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "a1682193-c2a1-4693-859b-5aa27f659cef",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "Health": 0,
+          "IsStatic": true,
+          "MaterialGroup": null,
+          "Model": {
+            "Id": "5ac83570-eabe-468b-8d4a-82209a9f93fa",
+            "Path": "fbx/lobby_newyear/present_9.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnGibsCreated": null,
+          "OnPropBreak": null,
+          "OnPropTakeDamage": null,
+          "StartAsleep": false,
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "b8ab4d3c-f8a0-452e-8798-92cebd2de587",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LightmapOffset": null,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": {
+            "Id": "5ac83570-eabe-468b-8d4a-82209a9f93fa",
+            "Path": "fbx/lobby_newyear/present_9.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelCollider",
+          "__guid": "6812e924-b3a2-416f-b32d-ab71bcb4fb3f",
+          "__enabled": false,
+          "Flags": 0,
+          "ColliderFlags": 0,
+          "Elasticity": null,
+          "Friction": null,
+          "IsTrigger": false,
+          "Model": {
+            "Id": "5ac83570-eabe-468b-8d4a-82209a9f93fa",
+            "Path": "fbx/lobby_newyear/present_9.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnObjectTriggerEnter": null,
+          "OnObjectTriggerExit": null,
+          "OnTriggerEnter": null,
+          "OnTriggerExit": null,
+          "RollingResistance": null,
+          "Static": true,
+          "Surface": null,
+          "SurfaceVelocity": "0,0,0"
+        }
+      ],
+      "Children": []
     }
   ],
   "SceneProperties": {
@@ -3107,12 +3649,16 @@
   "Title": "Shader Test",
   "Description": null,
   "__references": [
+    "deruneltd.m41a_rifle#41522",
     "facepunch.snowman#442608",
     "facepunch.ticket_machine#442632",
     "facepunch.water_drum_01#442191",
     "gmk.letter_h#445709",
     "gmk.letter_i#445710",
     "mygames.merchant#446675",
+    "nightstudio.christmas_present_white_v3#464901",
+    "nightstudio.christmas_present#464905",
+    "nightstudio.pitchfork_tr#464869",
     "pldr.silicone_duck#9864",
     "realm.scp939#203975",
     "rust.bear#307152",

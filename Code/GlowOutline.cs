@@ -35,8 +35,8 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 	[Property, Range( 1.0f, 10.0f ), Step( 0.25f ), Description( "How big you want the glow to be." ), Feature( "Glow Settings" )]
 	private float glowSize = 5.0f;
 
-	[Property, Range( 0.25f, 10.0f ), Step( 0.25f ), Description( "How bright you want the glow to be." ), Feature( "Glow Settings" )]
-	private float glowIntensity = 10.0f;
+	[Property, Range(0, 20.0f ), Step( 1.0f ), Description( "How bright you want the glow to be." ), Feature( "Glow Settings" )]
+	private float glowIntensity = 15.0f;
 
 	[Property, Feature( "Glow Settings" ), Description( "If enabled, automatically finds all objects with a `Glowable` component and applies a glow effect." )]
 	private readonly bool autoFindGlowables = false;
@@ -59,15 +59,15 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 		{
 			glowMips = 1;
 			DownSampleMethod = DownSampleMethods.GaussianBlur;
-			glowIntensity = 10.0f;
-			glowSize = 8.0f;
+			glowIntensity = 15.0f;
+			glowSize = 5.0f;
 		}
 		else
 		{
 			glowMips = 0;
 			DownSampleMethod = DownSampleMethods.Box;
 			glowSize = 3.0f;
-			glowIntensity = 10.0f;
+			glowIntensity = 15.0f;
 		}
 	}
 
@@ -177,8 +177,8 @@ public sealed class GlowOutline : BasePostProcess<GlowOutline>
 				commandList.SetRenderTarget( tmpRT );
 				commandList.Attributes.Set( "TextureToBlur", blurredRT.ColorTexture );
 				commandList.Attributes.Set( "GlowSize", glowSize );
-				commandList.Blit( Material.FromShader( "shaders/BlurVertical.shader" ) );
 				commandList.Attributes.Set( "MipsLevel", glowMips );
+				commandList.Blit( Material.FromShader( "shaders/BlurVertical.shader" ) );
 				commandList.ClearRenderTarget();
 
 				commandList.GenerateMipMaps( tmpRT, downSampleMethod );
